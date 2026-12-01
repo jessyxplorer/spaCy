@@ -1,9 +1,9 @@
-runs-on: ubuntu-22.04name: Python Docker CI-CD
+name: Python Docker CI-CD
 
 on:
   push:
     branches:
-      - master
+      - dev
   workflow_dispatch:
 
 permissions:
@@ -56,4 +56,4 @@ jobs:
           tags: |
             ${{ secrets.DOCKER_USERNAME }}/spacy:latest
             ${{ secrets.DOCKER_USERNAME }}/spacy:${{ github.sha }}
-            
+
